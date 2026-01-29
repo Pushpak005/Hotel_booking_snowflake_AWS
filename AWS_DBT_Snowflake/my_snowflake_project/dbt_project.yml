@@ -1,0 +1,36 @@
+
+name: 'my_snowflake_project'
+version: '1.0.0'
+config-version: 2
+
+profile: 'my_snowflake_project'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:         
+  - "target"
+  - "logs"
+  - "dbt_packages"
+
+
+models:
+  my_snowflake_project:   
+    bronze:
+      +materialized: table
+      +schema: bronze 
+
+    silver:
+      +materialized: table
+      +schema: silver
+      
+    gold:
+      +materialized: table 
+      +schema: gold   
+      ephimeral:
+        +materialized: ephemeral
+

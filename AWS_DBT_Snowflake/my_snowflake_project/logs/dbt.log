@@ -1,0 +1,2579 @@
+[0m16:52:53.505731 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc0d070>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c7e0fe0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c7e1070>]}
+
+
+============================== 16:52:53.512200 | 4b10d2df-9d96-414e-8cfe-0c7459dd1ca3 ==============================
+[0m16:52:53.512200 [info ] [MainThread]: Running with dbt=1.11.2
+[0m16:52:53.514007 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project', 'no_print': 'None', 'log_path': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/logs', 'write_json': 'True', 'log_cache_events': 'False', 'printer_width': '80', 'target_path': 'None', 'quiet': 'False', 'fail_fast': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'invocation_command': 'dbt build', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_format': 'default', 'static_parser': 'True'}
+[0m16:52:53.907080 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:52:53.907523 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:52:53.907714 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:52:54.023492 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cce6000>]}
+[0m16:52:54.104501 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d46acf0>]}
+[0m16:52:54.105360 [info ] [MainThread]: Registered adapter: snowflake=1.11.1
+[0m16:52:54.215668 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m16:52:54.216234 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m16:52:54.217354 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e1c7800>]}
+[0m16:52:55.173786 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f51da60>]}
+[0m16:52:55.228738 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/manifest.json
+[0m16:52:55.230177 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/semantic_manifest.json
+[0m16:52:55.334213 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e9494c0>]}
+[0m16:52:55.334556 [info ] [MainThread]: Found 8 models, 3 analyses, 1 snapshot, 3 sources, 528 macros
+[0m16:52:55.335960 [info ] [MainThread]: 
+[0m16:52:55.336187 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m16:52:55.336363 [info ] [MainThread]: 
+[0m16:52:55.336649 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m16:52:55.339356 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_AIRBNB'
+[0m16:52:55.388027 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB"
+[0m16:52:55.388298 [debug] [ThreadPool]: On list_AIRBNB: show terse schemas in database AIRBNB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB"} */
+[0m16:52:55.388480 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:52:56.397653 [debug] [ThreadPool]: SQL status: SUCCESS 8 in 1.009 seconds
+[0m16:52:56.403808 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB"
+[0m16:52:56.404315 [debug] [ThreadPool]: On list_AIRBNB: show terse schemas in database AIRBNB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB"} */
+[0m16:52:56.496337 [debug] [ThreadPool]: SQL status: SUCCESS 8 in 0.091 seconds
+[0m16:52:56.503005 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB"
+[0m16:52:56.503809 [debug] [ThreadPool]: On list_AIRBNB: show terse schemas in database AIRBNB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB"} */
+[0m16:52:56.578553 [debug] [ThreadPool]: SQL status: SUCCESS 8 in 0.074 seconds
+[0m16:52:56.581765 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB, now list_AIRBNB_silver)
+[0m16:52:56.593813 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_silver"
+[0m16:52:56.594163 [debug] [ThreadPool]: On list_AIRBNB_silver: show objects in AIRBNB.silver
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_silver"} */;
+[0m16:52:56.684419 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.090 seconds
+[0m16:52:56.687080 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB_silver, now list_AIRBNB_gold)
+[0m16:52:56.690618 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_gold"
+[0m16:52:56.690985 [debug] [ThreadPool]: On list_AIRBNB_gold: show objects in AIRBNB.gold
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_gold"} */;
+[0m16:52:56.773023 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.082 seconds
+[0m16:52:56.776241 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB_gold, now list_AIRBNB_bronze)
+[0m16:52:56.780833 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_bronze"
+[0m16:52:56.781425 [debug] [ThreadPool]: On list_AIRBNB_bronze: show objects in AIRBNB.bronze
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_bronze"} */;
+[0m16:52:56.873700 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.092 seconds
+[0m16:52:56.876531 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f47b140>]}
+[0m16:52:56.879476 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.bronze_bookings
+[0m16:52:56.880128 [info ] [Thread-2 (]: 1 of 8 START sql incremental model bronze.bronze_bookings ...................... [RUN]
+[0m16:52:56.880658 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_AIRBNB_bronze, now model.my_snowflake_project.bronze_bookings)
+[0m16:52:56.881067 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.bronze_bookings
+[0m16:52:56.894568 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.bronze_bookings"
+[0m16:52:56.896033 [debug] [Thread-2 (]: Began executing node model.my_snowflake_project.bronze_bookings
+[0m16:52:56.944501 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_bookings"
+[0m16:52:56.945008 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_bookings: create or replace  temporary view AIRBNB.bronze.bronze_bookings__dbt_tmp
+  
+  
+  
+  
+  as (
+    
+
+
+SELECT * FROM AIRBNB.staging.bookings
+
+
+    WHERE CREATED_AT > (SELECT COALESCE( MAX(CREATED_AT), '1900-01-01 00:00:00') FROM AIRBNB.bronze.bronze_bookings)
+
+  )
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_bookings"} */;
+[0m16:52:57.159377 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.214 seconds
+[0m16:52:57.170020 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_bookings"
+[0m16:52:57.170380 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_bookings: describe table AIRBNB.bronze.bronze_bookings__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_bookings"} */
+[0m16:52:57.247748 [debug] [Thread-2 (]: SQL status: SUCCESS 9 in 0.077 seconds
+[0m16:52:57.255256 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_bookings"
+[0m16:52:57.255993 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_bookings: describe table AIRBNB.bronze.bronze_bookings
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_bookings"} */
+[0m16:52:57.341212 [debug] [Thread-2 (]: SQL status: SUCCESS 9 in 0.084 seconds
+[0m16:52:57.359007 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_bookings"
+[0m16:52:57.359628 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_bookings: describe table "AIRBNB"."BRONZE"."BRONZE_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_bookings"} */
+[0m16:52:57.428843 [debug] [Thread-2 (]: SQL status: SUCCESS 9 in 0.069 seconds
+[0m16:52:57.456968 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_snowflake_project.bronze_bookings"
+[0m16:52:57.459000 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_bookings"
+[0m16:52:57.459476 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_bookings: -- back compat for old kwarg name
+  
+  begin
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_bookings"} */;
+[0m16:52:57.565454 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.106 seconds
+[0m16:52:57.565915 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_bookings"
+[0m16:52:57.566408 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_bookings: insert into AIRBNB.bronze.bronze_bookings ("BOOKING_ID", "LISTING_ID", "BOOKING_DATE", "NIGHTS_BOOKED", "BOOKING_AMOUNT", "CLEANING_FEE", "SERVICE_FEE", "BOOKING_STATUS", "CREATED_AT")
+        (
+            select "BOOKING_ID", "LISTING_ID", "BOOKING_DATE", "NIGHTS_BOOKED", "BOOKING_AMOUNT", "CLEANING_FEE", "SERVICE_FEE", "BOOKING_STATUS", "CREATED_AT"
+            from AIRBNB.bronze.bronze_bookings__dbt_tmp
+        )
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_bookings"} */;
+[0m16:52:57.821210 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.254 seconds
+[0m16:52:57.821696 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_bookings"
+[0m16:52:57.821966 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_bookings: COMMIT
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_bookings"} */
+[0m16:52:57.929080 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.107 seconds
+[0m16:52:57.935139 [debug] [Thread-2 (]: Applying DROP to: AIRBNB.bronze.bronze_bookings__dbt_tmp
+[0m16:52:57.939387 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_bookings"
+[0m16:52:57.939652 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_bookings: drop view if exists AIRBNB.bronze.bronze_bookings__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_bookings"} */
+[0m16:52:58.049685 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.110 seconds
+[0m16:52:58.073066 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10abb5460>]}
+[0m16:52:58.073769 [info ] [Thread-2 (]: 1 of 8 OK created sql incremental model bronze.bronze_bookings ................. [[32mSUCCESS 0[0m in 1.19s]
+[0m16:52:58.074346 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.bronze_bookings
+[0m16:52:58.074729 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.bronze_hosts
+[0m16:52:58.075338 [info ] [Thread-2 (]: 2 of 8 START sql incremental model bronze.bronze_hosts ......................... [RUN]
+[0m16:52:58.075923 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.bronze_bookings, now model.my_snowflake_project.bronze_hosts)
+[0m16:52:58.076251 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.bronze_hosts
+[0m16:52:58.080788 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.bronze_hosts"
+[0m16:52:58.081477 [debug] [Thread-2 (]: Began executing node model.my_snowflake_project.bronze_hosts
+[0m16:52:58.084217 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_hosts"
+[0m16:52:58.084523 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_hosts: create or replace  temporary view AIRBNB.bronze.bronze_hosts__dbt_tmp
+  
+  
+  
+  
+  as (
+    
+
+
+SELECT * FROM AIRBNB.staging.hosts
+
+
+    WHERE CREATED_AT > (SELECT COALESCE( MAX(CREATED_AT), '1900-01-01 00:00:00') FROM AIRBNB.bronze.bronze_hosts)
+
+  )
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_hosts"} */;
+[0m16:52:58.297623 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.213 seconds
+[0m16:52:58.302111 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_hosts"
+[0m16:52:58.302612 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_hosts: describe table AIRBNB.bronze.bronze_hosts__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_hosts"} */
+[0m16:52:58.383829 [debug] [Thread-2 (]: SQL status: SUCCESS 6 in 0.081 seconds
+[0m16:52:58.391110 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_hosts"
+[0m16:52:58.391432 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_hosts: describe table AIRBNB.bronze.bronze_hosts
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_hosts"} */
+[0m16:52:58.463464 [debug] [Thread-2 (]: SQL status: SUCCESS 6 in 0.072 seconds
+[0m16:52:58.468162 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_hosts"
+[0m16:52:58.468553 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_hosts: describe table "AIRBNB"."BRONZE"."BRONZE_HOSTS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_hosts"} */
+[0m16:52:58.538004 [debug] [Thread-2 (]: SQL status: SUCCESS 6 in 0.069 seconds
+[0m16:52:58.542309 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_snowflake_project.bronze_hosts"
+[0m16:52:58.543242 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_hosts"
+[0m16:52:58.543533 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_hosts: -- back compat for old kwarg name
+  
+  begin
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_hosts"} */;
+[0m16:52:58.629750 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.085 seconds
+[0m16:52:58.632221 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_hosts"
+[0m16:52:58.633035 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_hosts: insert into AIRBNB.bronze.bronze_hosts ("HOST_ID", "HOST_NAME", "HOST_SINCE", "IS_SUPERHOST", "RESPONSE_RATE", "CREATED_AT")
+        (
+            select "HOST_ID", "HOST_NAME", "HOST_SINCE", "IS_SUPERHOST", "RESPONSE_RATE", "CREATED_AT"
+            from AIRBNB.bronze.bronze_hosts__dbt_tmp
+        )
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_hosts"} */;
+[0m16:52:58.858130 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.224 seconds
+[0m16:52:58.859043 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_hosts"
+[0m16:52:58.859712 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_hosts: COMMIT
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_hosts"} */
+[0m16:52:58.982243 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.122 seconds
+[0m16:52:58.987796 [debug] [Thread-2 (]: Applying DROP to: AIRBNB.bronze.bronze_hosts__dbt_tmp
+[0m16:52:58.988886 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_hosts"
+[0m16:52:58.989392 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_hosts: drop view if exists AIRBNB.bronze.bronze_hosts__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_hosts"} */
+[0m16:52:59.095808 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.106 seconds
+[0m16:52:59.098386 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ff7f7d0>]}
+[0m16:52:59.099137 [info ] [Thread-2 (]: 2 of 8 OK created sql incremental model bronze.bronze_hosts .................... [[32mSUCCESS 0[0m in 1.02s]
+[0m16:52:59.099815 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.bronze_hosts
+[0m16:52:59.100284 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.bronze_listings
+[0m16:52:59.101024 [info ] [Thread-2 (]: 3 of 8 START sql incremental model bronze.bronze_listings ...................... [RUN]
+[0m16:52:59.101727 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.bronze_hosts, now model.my_snowflake_project.bronze_listings)
+[0m16:52:59.102190 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.bronze_listings
+[0m16:52:59.106820 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.bronze_listings"
+[0m16:52:59.107814 [debug] [Thread-2 (]: Began executing node model.my_snowflake_project.bronze_listings
+[0m16:52:59.112158 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_listings"
+[0m16:52:59.112777 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_listings: create or replace  temporary view AIRBNB.bronze.bronze_listings__dbt_tmp
+  
+  
+  
+  
+  as (
+    
+
+
+SELECT * FROM AIRBNB.staging.listings
+
+
+
+    WHERE CREATED_AT > (SELECT COALESCE( MAX(CREATED_AT), '1900-01-01 00:00:00') FROM AIRBNB.bronze.bronze_listings)
+
+  )
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_listings"} */;
+[0m16:52:59.312965 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.200 seconds
+[0m16:52:59.319700 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_listings"
+[0m16:52:59.320537 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_listings: describe table AIRBNB.bronze.bronze_listings__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_listings"} */
+[0m16:52:59.402489 [debug] [Thread-2 (]: SQL status: SUCCESS 11 in 0.081 seconds
+[0m16:52:59.413712 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_listings"
+[0m16:52:59.414413 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_listings: describe table AIRBNB.bronze.bronze_listings
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_listings"} */
+[0m16:52:59.488610 [debug] [Thread-2 (]: SQL status: SUCCESS 11 in 0.073 seconds
+[0m16:52:59.498803 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_listings"
+[0m16:52:59.499541 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_listings: describe table "AIRBNB"."BRONZE"."BRONZE_LISTINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_listings"} */
+[0m16:52:59.575733 [debug] [Thread-2 (]: SQL status: SUCCESS 11 in 0.075 seconds
+[0m16:52:59.581645 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_snowflake_project.bronze_listings"
+[0m16:52:59.583699 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_listings"
+[0m16:52:59.584310 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_listings: -- back compat for old kwarg name
+  
+  begin
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_listings"} */;
+[0m16:52:59.676055 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.091 seconds
+[0m16:52:59.677697 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_listings"
+[0m16:52:59.678599 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_listings: insert into AIRBNB.bronze.bronze_listings ("LISTING_ID", "HOST_ID", "PROPERTY_TYPE", "ROOM_TYPE", "CITY", "COUNTRY", "ACCOMMODATES", "BEDROOMS", "BATHROOMS", "PRICE_PER_NIGHT", "CREATED_AT")
+        (
+            select "LISTING_ID", "HOST_ID", "PROPERTY_TYPE", "ROOM_TYPE", "CITY", "COUNTRY", "ACCOMMODATES", "BEDROOMS", "BATHROOMS", "PRICE_PER_NIGHT", "CREATED_AT"
+            from AIRBNB.bronze.bronze_listings__dbt_tmp
+        )
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_listings"} */;
+[0m16:52:59.898522 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.219 seconds
+[0m16:52:59.899802 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_listings"
+[0m16:52:59.900734 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_listings: COMMIT
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_listings"} */
+[0m16:53:00.003580 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.102 seconds
+[0m16:53:00.011244 [debug] [Thread-2 (]: Applying DROP to: AIRBNB.bronze.bronze_listings__dbt_tmp
+[0m16:53:00.012850 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.bronze_listings"
+[0m16:53:00.013553 [debug] [Thread-2 (]: On model.my_snowflake_project.bronze_listings: drop view if exists AIRBNB.bronze.bronze_listings__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.bronze_listings"} */
+[0m16:53:00.113790 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.099 seconds
+[0m16:53:00.117220 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f947dd0>]}
+[0m16:53:00.118284 [info ] [Thread-2 (]: 3 of 8 OK created sql incremental model bronze.bronze_listings ................. [[32mSUCCESS 0[0m in 1.02s]
+[0m16:53:00.119226 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.bronze_listings
+[0m16:53:00.119899 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.obt
+[0m16:53:00.120716 [info ] [Thread-2 (]: 4 of 8 START sql table model gold.obt .......................................... [RUN]
+[0m16:53:00.121706 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.bronze_listings, now model.my_snowflake_project.obt)
+[0m16:53:00.122390 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.obt
+[0m16:53:00.132520 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.obt"
+[0m16:53:00.134350 [debug] [Thread-2 (]: Began executing node model.my_snowflake_project.obt
+[0m16:53:00.164594 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_snowflake_project.obt"
+[0m16:53:00.166846 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.obt"
+[0m16:53:00.167189 [debug] [Thread-2 (]: On model.my_snowflake_project.obt: create or replace transient table AIRBNB.gold.obt
+    
+    
+    
+    as (
+
+SELECT
+    
+        silver_bookings.BOOKING_ID, silver_bookings.BOOKING_DATE, silver_bookings.TOTAL_AMOUNT, silver_bookings.SERVICE_FEE, silver_bookings.CLEANING_FEE, silver_bookings.BOOKING_STATUS, silver_bookings.CREATED_AT AS BOOKING_CREATED_AT, silver_bookings.LISTING_ID AS BOOKING_LISTING_ID,
+    
+        silver_listings.LISTING_ID, silver_listings.HOST_ID, silver_listings.PROPERTY_TYPE, silver_listings.ROOM_TYPE, silver_listings.CITY, silver_listings.COUNTRY, silver_listings.ACCOMMODATES, silver_listings.BEDROOMS, silver_listings.BATHROOMS, silver_listings.PRICE_PER_NIGHT, silver_listings.PRICE_PER_NIGHT_TAG,silver_listings.PRICE_PER_PERSON,silver_listings.CREATED_AT AS LISTING_CREATED_AT,
+    
+        silver_hosts.HOST_NAME, silver_hosts.IS_SUPERHOST, silver_hosts.HOST_SINCE, silver_hosts.RESPONSE_RATE, silver_hosts.RESPONSE_RATE_QUALITY, silver_hosts.CREATED_AT AS HOST_CREATED_AT
+    
+FROM AIRBNB.silver.silver_BOOKINGS AS silver_bookings
+
+
+LEFT JOIN AIRBNB.silver.silver_LISTINGS AS silver_listings
+    ON silver_bookings.LISTING_ID = silver_listings.LISTING_ID
+
+LEFT JOIN AIRBNB.silver.silver_HOSTS AS silver_hosts
+    ON silver_listings.HOST_ID = silver_hosts.HOST_ID
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.obt"} */;
+[0m16:53:01.020101 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.852 seconds
+[0m16:53:01.026420 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ff4a060>]}
+[0m16:53:01.027491 [info ] [Thread-2 (]: 4 of 8 OK created sql table model gold.obt ..................................... [[32mSUCCESS 1[0m in 0.90s]
+[0m16:53:01.028210 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.obt
+[0m16:53:01.028854 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.silver_bookings
+[0m16:53:01.029545 [info ] [Thread-2 (]: 5 of 8 START sql incremental model silver.silver_bookings ...................... [RUN]
+[0m16:53:01.030106 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.obt, now model.my_snowflake_project.silver_bookings)
+[0m16:53:01.030500 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.silver_bookings
+[0m16:53:01.035127 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.silver_bookings"
+[0m16:53:01.036167 [debug] [Thread-2 (]: Began executing node model.my_snowflake_project.silver_bookings
+[0m16:53:01.040221 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_bookings"
+[0m16:53:01.040742 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_bookings: create or replace  temporary view AIRBNB.silver.silver_bookings__dbt_tmp
+  
+  
+  
+  
+  as (
+    
+
+SELECT
+    BOOKING_ID,
+    LISTING_ID,
+    BOOKING_DATE,
+    
+    round(NIGHTS_BOOKED * BOOKING_AMOUNT,2)
+ AS TOTAL_AMOUNT,
+    SERVICE_FEE,
+    CLEANING_FEE,
+    BOOKING_STATUS,
+    CREATED_AT
+FROM AIRBNB.bronze.bronze_bookings
+
+
+    WHERE CREATED_AT > (
+        SELECT COALESCE(MAX(CREATED_AT), '1900-01-01 00:00:00')
+        FROM AIRBNB.silver.silver_bookings
+    )
+
+
+QUALIFY ROW_NUMBER() OVER (
+    PARTITION BY BOOKING_ID
+    ORDER BY CREATED_AT DESC
+) = 1
+  )
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_bookings"} */;
+[0m16:53:01.219744 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.178 seconds
+[0m16:53:01.223773 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_bookings"
+[0m16:53:01.224246 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_bookings: describe table AIRBNB.silver.silver_bookings__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_bookings"} */
+[0m16:53:01.304759 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.080 seconds
+[0m16:53:01.314738 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_bookings"
+[0m16:53:01.315429 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_bookings: describe table AIRBNB.silver.silver_bookings
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_bookings"} */
+[0m16:53:01.389334 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.073 seconds
+[0m16:53:01.396514 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_bookings"
+[0m16:53:01.397346 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_bookings: describe table "AIRBNB"."SILVER"."SILVER_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_bookings"} */
+[0m16:53:01.463271 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.065 seconds
+[0m16:53:01.497284 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_snowflake_project.silver_bookings"
+[0m16:53:01.499631 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_bookings"
+[0m16:53:01.500090 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_bookings: -- back compat for old kwarg name
+  
+  begin
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_bookings"} */;
+[0m16:53:01.595135 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.094 seconds
+[0m16:53:01.596413 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_bookings"
+[0m16:53:01.597092 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_bookings: merge into AIRBNB.silver.silver_bookings as DBT_INTERNAL_DEST
+        using AIRBNB.silver.silver_bookings__dbt_tmp as DBT_INTERNAL_SOURCE
+        on ((DBT_INTERNAL_SOURCE.booking_id = DBT_INTERNAL_DEST.booking_id))
+
+    
+    when matched then update set
+        "BOOKING_ID" = DBT_INTERNAL_SOURCE."BOOKING_ID","LISTING_ID" = DBT_INTERNAL_SOURCE."LISTING_ID","BOOKING_DATE" = DBT_INTERNAL_SOURCE."BOOKING_DATE","TOTAL_AMOUNT" = DBT_INTERNAL_SOURCE."TOTAL_AMOUNT","SERVICE_FEE" = DBT_INTERNAL_SOURCE."SERVICE_FEE","CLEANING_FEE" = DBT_INTERNAL_SOURCE."CLEANING_FEE","BOOKING_STATUS" = DBT_INTERNAL_SOURCE."BOOKING_STATUS","CREATED_AT" = DBT_INTERNAL_SOURCE."CREATED_AT"
+    
+
+    when not matched then insert
+        ("BOOKING_ID", "LISTING_ID", "BOOKING_DATE", "TOTAL_AMOUNT", "SERVICE_FEE", "CLEANING_FEE", "BOOKING_STATUS", "CREATED_AT")
+    values
+        ("BOOKING_ID", "LISTING_ID", "BOOKING_DATE", "TOTAL_AMOUNT", "SERVICE_FEE", "CLEANING_FEE", "BOOKING_STATUS", "CREATED_AT")
+
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_bookings"} */;
+[0m16:53:02.060290 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.462 seconds
+[0m16:53:02.062803 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_bookings"
+[0m16:53:02.064125 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_bookings: COMMIT
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_bookings"} */
+[0m16:53:02.308656 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.244 seconds
+[0m16:53:02.316292 [debug] [Thread-2 (]: Applying DROP to: AIRBNB.silver.silver_bookings__dbt_tmp
+[0m16:53:02.318112 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_bookings"
+[0m16:53:02.318742 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_bookings: drop view if exists AIRBNB.silver.silver_bookings__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_bookings"} */
+[0m16:53:02.430992 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.111 seconds
+[0m16:53:02.435909 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ff10fb0>]}
+[0m16:53:02.437154 [info ] [Thread-2 (]: 5 of 8 OK created sql incremental model silver.silver_bookings ................. [[32mSUCCESS 0[0m in 1.41s]
+[0m16:53:02.438069 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.silver_bookings
+[0m16:53:02.438705 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.silver_hosts
+[0m16:53:02.439569 [info ] [Thread-2 (]: 6 of 8 START sql incremental model silver.silver_hosts ......................... [RUN]
+[0m16:53:02.440398 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.silver_bookings, now model.my_snowflake_project.silver_hosts)
+[0m16:53:02.441100 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.silver_hosts
+[0m16:53:02.447885 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.silver_hosts"
+[0m16:53:02.449237 [debug] [Thread-2 (]: Began executing node model.my_snowflake_project.silver_hosts
+[0m16:53:02.455878 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_hosts"
+[0m16:53:02.456606 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_hosts: create or replace  temporary view AIRBNB.silver.silver_hosts__dbt_tmp
+  
+  
+  
+  
+  as (
+    
+
+SELECT 
+    HOST_ID,
+    REPLACE(HOST_NAME, ' ', '_') AS HOST_NAME,
+    HOST_SINCE,
+    IS_SUPERHOST,
+    RESPONSE_RATE,
+
+    CASE 
+        WHEN RESPONSE_RATE > 95 THEN 'VERY GOOD'
+        WHEN RESPONSE_RATE > 80 THEN 'GOOD'
+        WHEN RESPONSE_RATE > 60 THEN 'AVERAGE'
+        ELSE 'POOR'
+    END AS RESPONSE_RATE_QUALITY,
+
+    CREATED_AT
+FROM AIRBNB.bronze.bronze_hosts
+
+
+    WHERE CREATED_AT > (
+        SELECT COALESCE(MAX(CREATED_AT), '1900-01-01 00:00:00')
+        FROM AIRBNB.silver.silver_hosts
+    )
+
+
+QUALIFY ROW_NUMBER() OVER (
+    PARTITION BY HOST_ID
+    ORDER BY CREATED_AT DESC
+) = 1
+  )
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_hosts"} */;
+[0m16:53:02.628784 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.171 seconds
+[0m16:53:02.635855 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_hosts"
+[0m16:53:02.636722 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_hosts: describe table AIRBNB.silver.silver_hosts__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_hosts"} */
+[0m16:53:02.720352 [debug] [Thread-2 (]: SQL status: SUCCESS 7 in 0.083 seconds
+[0m16:53:02.729814 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_hosts"
+[0m16:53:02.730530 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_hosts: describe table AIRBNB.silver.silver_hosts
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_hosts"} */
+[0m16:53:02.798461 [debug] [Thread-2 (]: SQL status: SUCCESS 7 in 0.067 seconds
+[0m16:53:02.806224 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_hosts"
+[0m16:53:02.806950 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_hosts: describe table "AIRBNB"."SILVER"."SILVER_HOSTS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_hosts"} */
+[0m16:53:02.877700 [debug] [Thread-2 (]: SQL status: SUCCESS 7 in 0.070 seconds
+[0m16:53:02.880626 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_snowflake_project.silver_hosts"
+[0m16:53:02.881893 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_hosts"
+[0m16:53:02.882193 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_hosts: -- back compat for old kwarg name
+  
+  begin
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_hosts"} */;
+[0m16:53:02.967185 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.085 seconds
+[0m16:53:02.967613 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_hosts"
+[0m16:53:02.968011 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_hosts: merge into AIRBNB.silver.silver_hosts as DBT_INTERNAL_DEST
+        using AIRBNB.silver.silver_hosts__dbt_tmp as DBT_INTERNAL_SOURCE
+        on ((DBT_INTERNAL_SOURCE.host_id = DBT_INTERNAL_DEST.host_id))
+
+    
+    when matched then update set
+        "HOST_ID" = DBT_INTERNAL_SOURCE."HOST_ID","HOST_NAME" = DBT_INTERNAL_SOURCE."HOST_NAME","HOST_SINCE" = DBT_INTERNAL_SOURCE."HOST_SINCE","IS_SUPERHOST" = DBT_INTERNAL_SOURCE."IS_SUPERHOST","RESPONSE_RATE" = DBT_INTERNAL_SOURCE."RESPONSE_RATE","RESPONSE_RATE_QUALITY" = DBT_INTERNAL_SOURCE."RESPONSE_RATE_QUALITY","CREATED_AT" = DBT_INTERNAL_SOURCE."CREATED_AT"
+    
+
+    when not matched then insert
+        ("HOST_ID", "HOST_NAME", "HOST_SINCE", "IS_SUPERHOST", "RESPONSE_RATE", "RESPONSE_RATE_QUALITY", "CREATED_AT")
+    values
+        ("HOST_ID", "HOST_NAME", "HOST_SINCE", "IS_SUPERHOST", "RESPONSE_RATE", "RESPONSE_RATE_QUALITY", "CREATED_AT")
+
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_hosts"} */;
+[0m16:53:03.399934 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.431 seconds
+[0m16:53:03.404112 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_hosts"
+[0m16:53:03.409489 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_hosts: COMMIT
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_hosts"} */
+[0m16:53:03.610964 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.201 seconds
+[0m16:53:03.620813 [debug] [Thread-2 (]: Applying DROP to: AIRBNB.silver.silver_hosts__dbt_tmp
+[0m16:53:03.622125 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_hosts"
+[0m16:53:03.622767 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_hosts: drop view if exists AIRBNB.silver.silver_hosts__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_hosts"} */
+[0m16:53:03.737590 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.114 seconds
+[0m16:53:03.741711 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f8eaea0>]}
+[0m16:53:03.743043 [info ] [Thread-2 (]: 6 of 8 OK created sql incremental model silver.silver_hosts .................... [[32mSUCCESS 0[0m in 1.30s]
+[0m16:53:03.744420 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.silver_hosts
+[0m16:53:03.745370 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.silver_listings
+[0m16:53:03.746307 [info ] [Thread-2 (]: 7 of 8 START sql incremental model silver.silver_listings ...................... [RUN]
+[0m16:53:03.747041 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.silver_hosts, now model.my_snowflake_project.silver_listings)
+[0m16:53:03.747624 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.silver_listings
+[0m16:53:03.755374 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.silver_listings"
+[0m16:53:03.756682 [debug] [Thread-2 (]: Began executing node model.my_snowflake_project.silver_listings
+[0m16:53:03.763854 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_listings"
+[0m16:53:03.764616 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_listings: create or replace  temporary view AIRBNB.silver.silver_listings__dbt_tmp
+  
+  
+  
+  
+  as (
+    
+
+SELECT
+    LISTING_ID,
+    HOST_ID,
+    PROPERTY_TYPE,
+    ROOM_TYPE,
+    
+    TRIM(UPPER(CITY))
+ AS CITY,
+    
+    TRIM(UPPER(COUNTRY))
+ AS COUNTRY,
+    ACCOMMODATES,
+    BEDROOMS,
+    BATHROOMS,
+    PRICE_PER_NIGHT,
+
+    
+    CASE
+        WHEN PRICE_PER_NIGHT < 100 THEN 'low'
+        WHEN PRICE_PER_NIGHT < 200 THEN 'medium'
+        ELSE 'high'
+    END
+ 
+ AS PRICE_PER_NIGHT_TAG,
+
+    ROUND(PRICE_PER_NIGHT / NULLIF(ACCOMMODATES, 0), 2) AS PRICE_PER_PERSON,
+    CREATED_AT
+FROM AIRBNB.bronze.bronze_listings
+
+
+    WHERE CREATED_AT > (
+        SELECT COALESCE(MAX(CREATED_AT), '1900-01-01 00:00:00')
+        FROM AIRBNB.silver.silver_listings
+    )
+
+
+QUALIFY ROW_NUMBER() OVER (
+    PARTITION BY LISTING_ID
+    ORDER BY CREATED_AT DESC
+) = 1
+  )
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_listings"} */;
+[0m16:53:03.940278 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.175 seconds
+[0m16:53:03.945254 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_listings"
+[0m16:53:03.945882 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_listings: describe table AIRBNB.silver.silver_listings__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_listings"} */
+[0m16:53:04.027546 [debug] [Thread-2 (]: SQL status: SUCCESS 13 in 0.081 seconds
+[0m16:53:04.034939 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_listings"
+[0m16:53:04.035629 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_listings: describe table AIRBNB.silver.silver_listings
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_listings"} */
+[0m16:53:04.107211 [debug] [Thread-2 (]: SQL status: SUCCESS 13 in 0.071 seconds
+[0m16:53:04.115827 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_listings"
+[0m16:53:04.116609 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_listings: describe table "AIRBNB"."SILVER"."SILVER_LISTINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_listings"} */
+[0m16:53:04.190299 [debug] [Thread-2 (]: SQL status: SUCCESS 13 in 0.073 seconds
+[0m16:53:04.197382 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_snowflake_project.silver_listings"
+[0m16:53:04.200618 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_listings"
+[0m16:53:04.201156 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_listings: -- back compat for old kwarg name
+  
+  begin
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_listings"} */;
+[0m16:53:04.287027 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.085 seconds
+[0m16:53:04.287363 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_listings"
+[0m16:53:04.287622 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_listings: merge into AIRBNB.silver.silver_listings as DBT_INTERNAL_DEST
+        using AIRBNB.silver.silver_listings__dbt_tmp as DBT_INTERNAL_SOURCE
+        on ((DBT_INTERNAL_SOURCE.listing_id = DBT_INTERNAL_DEST.listing_id))
+
+    
+    when matched then update set
+        "LISTING_ID" = DBT_INTERNAL_SOURCE."LISTING_ID","HOST_ID" = DBT_INTERNAL_SOURCE."HOST_ID","PROPERTY_TYPE" = DBT_INTERNAL_SOURCE."PROPERTY_TYPE","ROOM_TYPE" = DBT_INTERNAL_SOURCE."ROOM_TYPE","CITY" = DBT_INTERNAL_SOURCE."CITY","COUNTRY" = DBT_INTERNAL_SOURCE."COUNTRY","ACCOMMODATES" = DBT_INTERNAL_SOURCE."ACCOMMODATES","BEDROOMS" = DBT_INTERNAL_SOURCE."BEDROOMS","BATHROOMS" = DBT_INTERNAL_SOURCE."BATHROOMS","PRICE_PER_NIGHT" = DBT_INTERNAL_SOURCE."PRICE_PER_NIGHT","PRICE_PER_NIGHT_TAG" = DBT_INTERNAL_SOURCE."PRICE_PER_NIGHT_TAG","PRICE_PER_PERSON" = DBT_INTERNAL_SOURCE."PRICE_PER_PERSON","CREATED_AT" = DBT_INTERNAL_SOURCE."CREATED_AT"
+    
+
+    when not matched then insert
+        ("LISTING_ID", "HOST_ID", "PROPERTY_TYPE", "ROOM_TYPE", "CITY", "COUNTRY", "ACCOMMODATES", "BEDROOMS", "BATHROOMS", "PRICE_PER_NIGHT", "PRICE_PER_NIGHT_TAG", "PRICE_PER_PERSON", "CREATED_AT")
+    values
+        ("LISTING_ID", "HOST_ID", "PROPERTY_TYPE", "ROOM_TYPE", "CITY", "COUNTRY", "ACCOMMODATES", "BEDROOMS", "BATHROOMS", "PRICE_PER_NIGHT", "PRICE_PER_NIGHT_TAG", "PRICE_PER_PERSON", "CREATED_AT")
+
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_listings"} */;
+[0m16:53:04.738982 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.451 seconds
+[0m16:53:04.740651 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_listings"
+[0m16:53:04.741383 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_listings: COMMIT
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_listings"} */
+[0m16:53:04.956022 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.214 seconds
+[0m16:53:04.964492 [debug] [Thread-2 (]: Applying DROP to: AIRBNB.silver.silver_listings__dbt_tmp
+[0m16:53:04.966364 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.silver_listings"
+[0m16:53:04.967060 [debug] [Thread-2 (]: On model.my_snowflake_project.silver_listings: drop view if exists AIRBNB.silver.silver_listings__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.silver_listings"} */
+[0m16:53:05.083007 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.115 seconds
+[0m16:53:05.087832 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e86c590>]}
+[0m16:53:05.088828 [info ] [Thread-2 (]: 7 of 8 OK created sql incremental model silver.silver_listings ................. [[32mSUCCESS 0[0m in 1.34s]
+[0m16:53:05.089703 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.silver_listings
+[0m16:53:05.090251 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.bookings
+[0m16:53:05.090852 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.silver_listings, now model.my_snowflake_project.bookings)
+[0m16:53:05.091445 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.bookings
+[0m16:53:05.095414 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.bookings"
+[0m16:53:05.096924 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.bookings
+[0m16:53:05.098285 [debug] [Thread-2 (]: Began running node snapshot.my_snowflake_project.dim_bookings
+[0m16:53:05.098924 [info ] [Thread-2 (]: 8 of 8 START snapshot gold.dim_bookings ........................................ [RUN]
+[0m16:53:05.099583 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.bookings, now snapshot.my_snowflake_project.dim_bookings)
+[0m16:53:05.100017 [debug] [Thread-2 (]: Began compiling node snapshot.my_snowflake_project.dim_bookings
+[0m16:53:05.104808 [debug] [Thread-2 (]: Began executing node snapshot.my_snowflake_project.dim_bookings
+[0m16:53:05.152971 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:05.153345 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m16:53:05.224685 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.071 seconds
+[0m16:53:05.255679 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:05.256034 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: create or replace temporary table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+as (
+    
+    
+    with snapshot_query as (
+
+        with __dbt__cte__bookings as (
+
+
+WITH bookings AS
+(
+    SELECT 
+        BOOKING_ID,
+        BOOKING_DATE,
+        BOOKING_STATUS,
+        BOOKING_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM bookings
+) select * from __dbt__cte__bookings
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+
+        from "AIRBNB"."GOLD"."DIM_BOOKINGS"
+        where
+            
+		
+		
+
+		
+                ( (dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or dbt_valid_to is null )
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            
+  
+  coalesce(nullif(BOOKING_CREATED_AT, BOOKING_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+,
+            md5(coalesce(cast(BOOKING_ID as varchar ), '')
+         || '|' || coalesce(cast(BOOKING_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            BOOKING_CREATED_AT as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */;
+[0m16:53:05.781826 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.525 seconds
+[0m16:53:05.789173 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:05.789960 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m16:53:05.874311 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.083 seconds
+[0m16:53:05.882650 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:05.883520 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m16:53:05.950841 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.067 seconds
+[0m16:53:05.959219 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:05.959916 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m16:53:06.027171 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.067 seconds
+[0m16:53:06.031314 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:06.031766 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m16:53:06.092745 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.061 seconds
+[0m16:53:06.099172 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:06.099540 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m16:53:06.162827 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.063 seconds
+[0m16:53:06.185278 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:06.185779 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: select * from (
+        
+    
+    with snapshot_query as (
+
+        with __dbt__cte__bookings as (
+
+
+WITH bookings AS
+(
+    SELECT 
+        BOOKING_ID,
+        BOOKING_DATE,
+        BOOKING_STATUS,
+        BOOKING_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM bookings
+) select * from __dbt__cte__bookings
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+
+        from "AIRBNB"."GOLD"."DIM_BOOKINGS"
+        where
+            
+		
+		
+
+		
+                ( (dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or dbt_valid_to is null )
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            
+  
+  coalesce(nullif(BOOKING_CREATED_AT, BOOKING_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+,
+            md5(coalesce(cast(BOOKING_ID as varchar ), '')
+         || '|' || coalesce(cast(BOOKING_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            BOOKING_CREATED_AT as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m16:53:06.333214 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.147 seconds
+[0m16:53:06.339065 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:06.339495 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m16:53:06.409332 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.069 seconds
+[0m16:53:06.410233 [debug] [Thread-2 (]: Writing runtime sql for node "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:06.412881 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:06.413380 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: BEGIN
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m16:53:06.497430 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.083 seconds
+[0m16:53:06.510908 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:06.532675 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: merge into "AIRBNB"."GOLD"."DIM_BOOKINGS" as DBT_INTERNAL_DEST
+    using "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp" as DBT_INTERNAL_SOURCE
+    on DBT_INTERNAL_SOURCE.dbt_scd_id = DBT_INTERNAL_DEST.dbt_scd_id
+
+    when matched
+     
+	
+	
+	and ((DBT_INTERNAL_DEST.dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or DBT_INTERNAL_DEST.dbt_valid_to is null)
+
+     
+     and DBT_INTERNAL_SOURCE.dbt_change_type in ('update', 'delete')
+        then update
+        set dbt_valid_to = DBT_INTERNAL_SOURCE.dbt_valid_to
+
+    when not matched
+     and DBT_INTERNAL_SOURCE.dbt_change_type = 'insert'
+        then insert ("BOOKING_ID", "BOOKING_DATE", "BOOKING_STATUS", "BOOKING_CREATED_AT", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+        values ("BOOKING_ID", "BOOKING_DATE", "BOOKING_STATUS", "BOOKING_CREATED_AT", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */;
+[0m16:53:06.914392 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.379 seconds
+[0m16:53:06.916281 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m16:53:06.917131 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: COMMIT
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m16:53:07.124557 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.207 seconds
+[0m16:53:07.136179 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '4b10d2df-9d96-414e-8cfe-0c7459dd1ca3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f9325a0>]}
+[0m16:53:07.136918 [info ] [Thread-2 (]: 8 of 8 OK snapshotted gold.dim_bookings ........................................ [[32mSUCCESS 0[0m in 2.04s]
+[0m16:53:07.137303 [debug] [Thread-2 (]: Finished running node snapshot.my_snowflake_project.dim_bookings
+[0m16:53:07.138276 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m16:53:07.138515 [debug] [MainThread]: Connection 'snapshot.my_snowflake_project.dim_bookings' was left open.
+[0m16:53:07.138729 [debug] [MainThread]: On snapshot.my_snowflake_project.dim_bookings: Close
+[0m16:53:07.234055 [info ] [MainThread]: 
+[0m16:53:07.234432 [info ] [MainThread]: Finished running 6 incremental models, 1 snapshot, 1 table model in 0 hours 0 minutes and 11.90 seconds (11.90s).
+[0m16:53:07.235570 [debug] [MainThread]: Command end result
+[0m16:53:07.262416 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/manifest.json
+[0m16:53:07.266076 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/semantic_manifest.json
+[0m16:53:07.272000 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/run_results.json
+[0m16:53:07.272329 [info ] [MainThread]: 
+[0m16:53:07.272678 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m16:53:07.272954 [info ] [MainThread]: 
+[0m16:53:07.273247 [info ] [MainThread]: Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=8
+[0m16:53:07.276384 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 13.864329, "process_in_blocks": "0", "process_kernel_time": 0.498169, "process_mem_max_rss": "201244672", "process_out_blocks": "0", "process_user_time": 3.441476}
+[0m16:53:07.276940 [debug] [MainThread]: Command `dbt build` succeeded at 16:53:07.276851 after 13.87 seconds
+[0m16:53:07.277381 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d4e7d40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104566c90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a005cd0>]}
+[0m16:53:07.277702 [debug] [MainThread]: Flushing usage events
+[0m16:53:08.493632 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:38:51.768223 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108d32cf0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1093a3b60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1093a38c0>]}
+
+
+============================== 17:38:51.772809 | b715871a-c71d-44cf-8d82-8e420c13e271 ==============================
+[0m17:38:51.772809 [info ] [MainThread]: Running with dbt=1.11.2
+[0m17:38:51.773199 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'no_print': 'None', 'profiles_dir': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'introspect': 'True', 'static_parser': 'True', 'write_json': 'True', 'quiet': 'False', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'printer_width': '80', 'partial_parse': 'True', 'log_path': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/logs', 'indirect_selection': 'eager', 'empty': 'False', 'target_path': 'None', 'version_check': 'True', 'log_cache_events': 'False', 'debug': 'False', 'invocation_command': 'dbt snapshot', 'use_experimental_parser': 'False'}
+[0m17:38:52.012653 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m17:38:52.012974 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m17:38:52.013161 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m17:38:52.121059 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b715871a-c71d-44cf-8d82-8e420c13e271', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106ad9eb0>]}
+[0m17:38:52.187541 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b715871a-c71d-44cf-8d82-8e420c13e271', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a17c890>]}
+[0m17:38:52.189056 [info ] [MainThread]: Registered adapter: snowflake=1.11.1
+[0m17:38:52.296797 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m17:38:52.402226 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m17:38:52.402624 [debug] [MainThread]: Partial parsing: added file: my_snowflake_project://snapshots/dim_hosts.yml
+[0m17:38:52.578063 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b715871a-c71d-44cf-8d82-8e420c13e271', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a863410>]}
+[0m17:38:52.633396 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/manifest.json
+[0m17:38:52.636316 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/semantic_manifest.json
+[0m17:38:52.650228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b715871a-c71d-44cf-8d82-8e420c13e271', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a85ccb0>]}
+[0m17:38:52.650529 [info ] [MainThread]: Found 9 models, 3 analyses, 2 snapshots, 3 sources, 528 macros
+[0m17:38:52.650736 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b715871a-c71d-44cf-8d82-8e420c13e271', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b367e90>]}
+[0m17:38:52.651829 [info ] [MainThread]: 
+[0m17:38:52.652049 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m17:38:52.652224 [info ] [MainThread]: 
+[0m17:38:52.652510 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m17:38:52.654875 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_AIRBNB'
+[0m17:38:52.705938 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB"
+[0m17:38:52.706206 [debug] [ThreadPool]: On list_AIRBNB: show terse schemas in database AIRBNB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB"} */
+[0m17:38:52.706382 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:38:53.739327 [debug] [ThreadPool]: SQL status: SUCCESS 8 in 1.033 seconds
+[0m17:38:53.744702 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB, now list_AIRBNB_silver)
+[0m17:38:53.764112 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_silver"
+[0m17:38:53.764602 [debug] [ThreadPool]: On list_AIRBNB_silver: show objects in AIRBNB.silver
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_silver"} */;
+[0m17:38:53.871429 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.106 seconds
+[0m17:38:53.873208 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB_silver, now list_AIRBNB_gold)
+[0m17:38:53.875706 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_gold"
+[0m17:38:53.875975 [debug] [ThreadPool]: On list_AIRBNB_gold: show objects in AIRBNB.gold
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_gold"} */;
+[0m17:38:53.959925 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.084 seconds
+[0m17:38:53.962233 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB_gold, now list_AIRBNB_bronze)
+[0m17:38:53.965629 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_bronze"
+[0m17:38:53.966020 [debug] [ThreadPool]: On list_AIRBNB_bronze: show objects in AIRBNB.bronze
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_bronze"} */;
+[0m17:38:54.063474 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.097 seconds
+[0m17:38:54.067611 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b715871a-c71d-44cf-8d82-8e420c13e271', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4d6ab0>]}
+[0m17:38:54.071689 [debug] [Thread-2 (]: Began running node snapshot.my_snowflake_project.dim_bookings
+[0m17:38:54.072400 [info ] [Thread-2 (]: 1 of 2 START snapshot gold.dim_bookings ........................................ [RUN]
+[0m17:38:54.072983 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_AIRBNB_bronze, now snapshot.my_snowflake_project.dim_bookings)
+[0m17:38:54.073435 [debug] [Thread-2 (]: Began compiling node snapshot.my_snowflake_project.dim_bookings
+[0m17:38:54.089532 [debug] [Thread-2 (]: Writing injected SQL for node "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:54.092526 [debug] [Thread-2 (]: Began executing node snapshot.my_snowflake_project.dim_bookings
+[0m17:38:54.138467 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:54.138809 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:38:54.350122 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.211 seconds
+[0m17:38:54.408438 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:54.408882 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: create or replace temporary table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+as (
+    
+    
+    with snapshot_query as (
+
+        with __dbt__cte__bookings as (
+
+
+WITH bookings AS
+(
+    SELECT 
+        BOOKING_ID,
+        BOOKING_DATE,
+        BOOKING_STATUS,
+        BOOKING_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM bookings
+) select * from __dbt__cte__bookings
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+
+        from "AIRBNB"."GOLD"."DIM_BOOKINGS"
+        where
+            
+		
+		
+
+		
+                ( (dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or dbt_valid_to is null )
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            
+  
+  coalesce(nullif(BOOKING_CREATED_AT, BOOKING_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+,
+            md5(coalesce(cast(BOOKING_ID as varchar ), '')
+         || '|' || coalesce(cast(BOOKING_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            BOOKING_CREATED_AT as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */;
+[0m17:38:56.466577 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 2.057 seconds
+[0m17:38:56.469780 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:56.470131 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:38:56.550954 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.080 seconds
+[0m17:38:56.555819 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:56.556186 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:38:56.635469 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.078 seconds
+[0m17:38:56.640821 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:56.641386 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:38:56.706585 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.065 seconds
+[0m17:38:56.712460 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:56.713105 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:38:56.784006 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.070 seconds
+[0m17:38:56.797404 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:56.798175 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:38:56.865790 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.067 seconds
+[0m17:38:56.902760 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:56.903440 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: select * from (
+        
+    
+    with snapshot_query as (
+
+        with __dbt__cte__bookings as (
+
+
+WITH bookings AS
+(
+    SELECT 
+        BOOKING_ID,
+        BOOKING_DATE,
+        BOOKING_STATUS,
+        BOOKING_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM bookings
+) select * from __dbt__cte__bookings
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+
+        from "AIRBNB"."GOLD"."DIM_BOOKINGS"
+        where
+            
+		
+		
+
+		
+                ( (dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or dbt_valid_to is null )
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            
+  
+  coalesce(nullif(BOOKING_CREATED_AT, BOOKING_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+,
+            md5(coalesce(cast(BOOKING_ID as varchar ), '')
+         || '|' || coalesce(cast(BOOKING_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            BOOKING_CREATED_AT as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:38:57.128188 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.224 seconds
+[0m17:38:57.133536 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:57.133890 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:38:57.196387 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.062 seconds
+[0m17:38:57.197299 [debug] [Thread-2 (]: Writing runtime sql for node "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:57.199738 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:57.200180 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: BEGIN
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:38:57.285461 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.085 seconds
+[0m17:38:57.286694 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:57.287642 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: merge into "AIRBNB"."GOLD"."DIM_BOOKINGS" as DBT_INTERNAL_DEST
+    using "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp" as DBT_INTERNAL_SOURCE
+    on DBT_INTERNAL_SOURCE.dbt_scd_id = DBT_INTERNAL_DEST.dbt_scd_id
+
+    when matched
+     
+	
+	
+	and ((DBT_INTERNAL_DEST.dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or DBT_INTERNAL_DEST.dbt_valid_to is null)
+
+     
+     and DBT_INTERNAL_SOURCE.dbt_change_type in ('update', 'delete')
+        then update
+        set dbt_valid_to = DBT_INTERNAL_SOURCE.dbt_valid_to
+
+    when not matched
+     and DBT_INTERNAL_SOURCE.dbt_change_type = 'insert'
+        then insert ("BOOKING_ID", "BOOKING_DATE", "BOOKING_STATUS", "BOOKING_CREATED_AT", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+        values ("BOOKING_ID", "BOOKING_DATE", "BOOKING_STATUS", "BOOKING_CREATED_AT", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */;
+[0m17:38:57.665976 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.377 seconds
+[0m17:38:57.667146 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:38:57.667887 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: COMMIT
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:38:57.854948 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.186 seconds
+[0m17:38:57.888035 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b715871a-c71d-44cf-8d82-8e420c13e271', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106ad9190>]}
+[0m17:38:57.889250 [info ] [Thread-2 (]: 1 of 2 OK snapshotted gold.dim_bookings ........................................ [[32mSUCCESS 0[0m in 3.81s]
+[0m17:38:57.890007 [debug] [Thread-2 (]: Finished running node snapshot.my_snowflake_project.dim_bookings
+[0m17:38:57.890485 [debug] [Thread-2 (]: Began running node snapshot.my_snowflake_project.dim_hosts
+[0m17:38:57.891129 [info ] [Thread-2 (]: 2 of 2 START snapshot gold.dim_hosts ........................................... [RUN]
+[0m17:38:57.891581 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly snapshot.my_snowflake_project.dim_bookings, now snapshot.my_snowflake_project.dim_hosts)
+[0m17:38:57.891954 [debug] [Thread-2 (]: Began compiling node snapshot.my_snowflake_project.dim_hosts
+[0m17:38:57.897824 [debug] [Thread-2 (]: Writing injected SQL for node "snapshot.my_snowflake_project.dim_hosts"
+[0m17:38:57.899297 [debug] [Thread-2 (]: Began executing node snapshot.my_snowflake_project.dim_hosts
+[0m17:38:57.915291 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:38:57.915757 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: select * from (
+        
+    
+
+    select *,
+        md5(coalesce(cast(HOST_ID as varchar ), '')
+         || '|' || coalesce(cast(HOST_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id,
+        HOST_CREATED_AT as dbt_updated_at,
+        HOST_CREATED_AT as dbt_valid_from,
+        
+  
+  coalesce(nullif(HOST_CREATED_AT, HOST_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+from (
+        with __dbt__cte__hosts as (
+
+
+WITH hosts AS
+(
+    SELECT 
+        HOST_ID,
+        HOST_NAME,
+        HOST_SINCE,
+        IS_SUPERHOST,
+        RESPONSE_RATE_QUALITY,
+        HOST_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM hosts
+) select * from __dbt__cte__hosts
+    ) sbq
+
+
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:38:58.048469 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.132 seconds
+[0m17:38:58.050016 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:38:58.050576 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:38:58.117028 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.066 seconds
+[0m17:38:58.118127 [debug] [Thread-2 (]: Writing runtime sql for node "snapshot.my_snowflake_project.dim_hosts"
+[0m17:38:58.120671 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:38:58.121231 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: create or replace transient table AIRBNB.gold.dim_hosts
+    
+    
+    
+    as (
+    
+
+    select *,
+        md5(coalesce(cast(HOST_ID as varchar ), '')
+         || '|' || coalesce(cast(HOST_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id,
+        HOST_CREATED_AT as dbt_updated_at,
+        HOST_CREATED_AT as dbt_valid_from,
+        
+  
+  coalesce(nullif(HOST_CREATED_AT, HOST_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+from (
+        with __dbt__cte__hosts as (
+
+
+WITH hosts AS
+(
+    SELECT 
+        HOST_ID,
+        HOST_NAME,
+        HOST_SINCE,
+        IS_SUPERHOST,
+        RESPONSE_RATE_QUALITY,
+        HOST_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM hosts
+) select * from __dbt__cte__hosts
+    ) sbq
+
+
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */;
+[0m17:38:58.569924 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.448 seconds
+[0m17:38:58.574909 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b715871a-c71d-44cf-8d82-8e420c13e271', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba3d6a0>]}
+[0m17:38:58.575605 [info ] [Thread-2 (]: 2 of 2 OK snapshotted gold.dim_hosts ........................................... [[32mSUCCESS 1[0m in 0.68s]
+[0m17:38:58.576237 [debug] [Thread-2 (]: Finished running node snapshot.my_snowflake_project.dim_hosts
+[0m17:38:58.577435 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:38:58.577671 [debug] [MainThread]: Connection 'snapshot.my_snowflake_project.dim_hosts' was left open.
+[0m17:38:58.577865 [debug] [MainThread]: On snapshot.my_snowflake_project.dim_hosts: Close
+[0m17:38:58.671557 [info ] [MainThread]: 
+[0m17:38:58.671958 [info ] [MainThread]: Finished running 2 snapshots in 0 hours 0 minutes and 6.02 seconds (6.02s).
+[0m17:38:58.672653 [debug] [MainThread]: Command end result
+[0m17:38:58.695004 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/manifest.json
+[0m17:38:58.697020 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/semantic_manifest.json
+[0m17:38:58.701310 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/run_results.json
+[0m17:38:58.701555 [info ] [MainThread]: 
+[0m17:38:58.701820 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:38:58.702004 [info ] [MainThread]: 
+[0m17:38:58.702222 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m17:38:58.704717 [debug] [MainThread]: Resource report: {"command_name": "snapshot", "command_success": true, "command_wall_clock_time": 6.989078, "process_in_blocks": "0", "process_kernel_time": 0.368254, "process_mem_max_rss": "161988608", "process_out_blocks": "0", "process_user_time": 1.968781}
+[0m17:38:58.705280 [debug] [MainThread]: Command `dbt snapshot` succeeded at 17:38:58.705219 after 6.99 seconds
+[0m17:38:58.705759 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b363a10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1093a3bc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1093a3cb0>]}
+[0m17:38:58.705991 [debug] [MainThread]: Flushing usage events
+[0m17:38:59.669017 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:53:27.281235 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a06f6e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4b4ec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4b4fb0>]}
+
+
+============================== 17:53:27.285924 | 67b2ddba-cfa8-4267-a4af-78eb58637b42 ==============================
+[0m17:53:27.285924 [info ] [MainThread]: Running with dbt=1.11.2
+[0m17:53:27.286289 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'empty': 'False', 'printer_width': '80', 'log_path': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/logs', 'static_parser': 'True', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'target_path': 'None', 'log_cache_events': 'False', 'warn_error': 'None', 'quiet': 'False', 'log_format': 'default', 'version_check': 'True', 'no_print': 'None', 'fail_fast': 'False', 'debug': 'False', 'profiles_dir': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'write_json': 'True', 'invocation_command': 'dbt snapshot'}
+[0m17:53:27.531336 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m17:53:27.531665 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m17:53:27.531855 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m17:53:27.640857 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '67b2ddba-cfa8-4267-a4af-78eb58637b42', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b1eda60>]}
+[0m17:53:27.706537 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '67b2ddba-cfa8-4267-a4af-78eb58637b42', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc41c10>]}
+[0m17:53:27.707950 [info ] [MainThread]: Registered adapter: snowflake=1.11.1
+[0m17:53:27.811744 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m17:53:27.919190 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m17:53:27.919618 [debug] [MainThread]: Partial parsing: added file: my_snowflake_project://snapshots/dim_listings.yml
+[0m17:53:28.095233 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '67b2ddba-cfa8-4267-a4af-78eb58637b42', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c677f20>]}
+[0m17:53:28.150999 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/manifest.json
+[0m17:53:28.152722 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/semantic_manifest.json
+[0m17:53:28.169281 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '67b2ddba-cfa8-4267-a4af-78eb58637b42', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c23be90>]}
+[0m17:53:28.169585 [info ] [MainThread]: Found 10 models, 3 analyses, 3 snapshots, 3 sources, 528 macros
+[0m17:53:28.169797 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '67b2ddba-cfa8-4267-a4af-78eb58637b42', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d1664e0>]}
+[0m17:53:28.170982 [info ] [MainThread]: 
+[0m17:53:28.171198 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m17:53:28.171372 [info ] [MainThread]: 
+[0m17:53:28.171655 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m17:53:28.174072 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_AIRBNB'
+[0m17:53:28.222324 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB"
+[0m17:53:28.222602 [debug] [ThreadPool]: On list_AIRBNB: show terse schemas in database AIRBNB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB"} */
+[0m17:53:28.222775 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:53:29.215074 [debug] [ThreadPool]: SQL status: SUCCESS 8 in 0.992 seconds
+[0m17:53:29.221604 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB, now list_AIRBNB_silver)
+[0m17:53:29.244836 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_silver"
+[0m17:53:29.245379 [debug] [ThreadPool]: On list_AIRBNB_silver: show objects in AIRBNB.silver
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_silver"} */;
+[0m17:53:29.339842 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.094 seconds
+[0m17:53:29.342697 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB_silver, now list_AIRBNB_gold)
+[0m17:53:29.348578 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_gold"
+[0m17:53:29.349118 [debug] [ThreadPool]: On list_AIRBNB_gold: show objects in AIRBNB.gold
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_gold"} */;
+[0m17:53:29.435138 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.086 seconds
+[0m17:53:29.436759 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB_gold, now list_AIRBNB_bronze)
+[0m17:53:29.439162 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_bronze"
+[0m17:53:29.439446 [debug] [ThreadPool]: On list_AIRBNB_bronze: show objects in AIRBNB.bronze
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_bronze"} */;
+[0m17:53:29.516951 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.077 seconds
+[0m17:53:29.519654 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '67b2ddba-cfa8-4267-a4af-78eb58637b42', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10be9ee40>]}
+[0m17:53:29.522245 [debug] [Thread-2 (]: Began running node snapshot.my_snowflake_project.dim_bookings
+[0m17:53:29.522770 [info ] [Thread-2 (]: 1 of 3 START snapshot gold.dim_bookings ........................................ [RUN]
+[0m17:53:29.523222 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_AIRBNB_bronze, now snapshot.my_snowflake_project.dim_bookings)
+[0m17:53:29.523571 [debug] [Thread-2 (]: Began compiling node snapshot.my_snowflake_project.dim_bookings
+[0m17:53:29.533037 [debug] [Thread-2 (]: Writing injected SQL for node "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:29.534583 [debug] [Thread-2 (]: Began executing node snapshot.my_snowflake_project.dim_bookings
+[0m17:53:29.572987 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:29.573307 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:53:29.639725 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.066 seconds
+[0m17:53:29.678769 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:29.679180 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: create or replace temporary table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+as (
+    
+    
+    with snapshot_query as (
+
+        with __dbt__cte__bookings as (
+
+
+WITH bookings AS
+(
+    SELECT 
+        BOOKING_ID,
+        BOOKING_DATE,
+        BOOKING_STATUS,
+        BOOKING_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM bookings
+) select * from __dbt__cte__bookings
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+
+        from "AIRBNB"."GOLD"."DIM_BOOKINGS"
+        where
+            
+		
+		
+
+		
+                ( (dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or dbt_valid_to is null )
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            
+  
+  coalesce(nullif(BOOKING_CREATED_AT, BOOKING_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+,
+            md5(coalesce(cast(BOOKING_ID as varchar ), '')
+         || '|' || coalesce(cast(BOOKING_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            BOOKING_CREATED_AT as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */;
+[0m17:53:30.107023 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.427 seconds
+[0m17:53:30.113841 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:30.114642 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:53:30.206325 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.091 seconds
+[0m17:53:30.214649 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:30.215314 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:53:30.283829 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.068 seconds
+[0m17:53:30.291875 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:30.292542 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:53:30.363530 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.070 seconds
+[0m17:53:30.370914 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:30.371580 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:53:30.440035 [debug] [Thread-2 (]: SQL status: SUCCESS 8 in 0.068 seconds
+[0m17:53:30.454884 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:30.455636 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: describe table "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:53:30.527551 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.071 seconds
+[0m17:53:30.569781 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:30.570452 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: select * from (
+        
+    
+    with snapshot_query as (
+
+        with __dbt__cte__bookings as (
+
+
+WITH bookings AS
+(
+    SELECT 
+        BOOKING_ID,
+        BOOKING_DATE,
+        BOOKING_STATUS,
+        BOOKING_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM bookings
+) select * from __dbt__cte__bookings
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+
+        from "AIRBNB"."GOLD"."DIM_BOOKINGS"
+        where
+            
+		
+		
+
+		
+                ( (dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or dbt_valid_to is null )
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            
+  
+  coalesce(nullif(BOOKING_CREATED_AT, BOOKING_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+,
+            md5(coalesce(cast(BOOKING_ID as varchar ), '')
+         || '|' || coalesce(cast(BOOKING_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            BOOKING_CREATED_AT as dbt_updated_at,
+            BOOKING_CREATED_AT as dbt_valid_from,
+            BOOKING_CREATED_AT as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data.dbt_valid_from < source_data.BOOKING_CREATED_AT)
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:53:30.720307 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.149 seconds
+[0m17:53:30.731638 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:30.732254 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:53:30.798569 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.066 seconds
+[0m17:53:30.800381 [debug] [Thread-2 (]: Writing runtime sql for node "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:30.804806 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:30.805442 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: BEGIN
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:53:30.891586 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.085 seconds
+[0m17:53:30.892845 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:30.893603 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: merge into "AIRBNB"."GOLD"."DIM_BOOKINGS" as DBT_INTERNAL_DEST
+    using "AIRBNB"."GOLD"."DIM_BOOKINGS__dbt_tmp" as DBT_INTERNAL_SOURCE
+    on DBT_INTERNAL_SOURCE.dbt_scd_id = DBT_INTERNAL_DEST.dbt_scd_id
+
+    when matched
+     
+	
+	
+	and ((DBT_INTERNAL_DEST.dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or DBT_INTERNAL_DEST.dbt_valid_to is null)
+
+     
+     and DBT_INTERNAL_SOURCE.dbt_change_type in ('update', 'delete')
+        then update
+        set dbt_valid_to = DBT_INTERNAL_SOURCE.dbt_valid_to
+
+    when not matched
+     and DBT_INTERNAL_SOURCE.dbt_change_type = 'insert'
+        then insert ("BOOKING_ID", "BOOKING_DATE", "BOOKING_STATUS", "BOOKING_CREATED_AT", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+        values ("BOOKING_ID", "BOOKING_DATE", "BOOKING_STATUS", "BOOKING_CREATED_AT", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */;
+[0m17:53:31.472541 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.578 seconds
+[0m17:53:31.475087 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_bookings"
+[0m17:53:31.475432 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_bookings: COMMIT
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_bookings"} */
+[0m17:53:31.645258 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.169 seconds
+[0m17:53:31.683863 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67b2ddba-cfa8-4267-a4af-78eb58637b42', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c363050>]}
+[0m17:53:31.685320 [info ] [Thread-2 (]: 1 of 3 OK snapshotted gold.dim_bookings ........................................ [[32mSUCCESS 0[0m in 2.16s]
+[0m17:53:31.686069 [debug] [Thread-2 (]: Finished running node snapshot.my_snowflake_project.dim_bookings
+[0m17:53:31.686526 [debug] [Thread-2 (]: Began running node snapshot.my_snowflake_project.dim_hosts
+[0m17:53:31.687185 [info ] [Thread-2 (]: 2 of 3 START snapshot gold.dim_hosts ........................................... [RUN]
+[0m17:53:31.687673 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly snapshot.my_snowflake_project.dim_bookings, now snapshot.my_snowflake_project.dim_hosts)
+[0m17:53:31.688002 [debug] [Thread-2 (]: Began compiling node snapshot.my_snowflake_project.dim_hosts
+[0m17:53:31.693992 [debug] [Thread-2 (]: Writing injected SQL for node "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:31.695329 [debug] [Thread-2 (]: Began executing node snapshot.my_snowflake_project.dim_hosts
+[0m17:53:31.700209 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:31.700528 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: describe table "AIRBNB"."GOLD"."DIM_HOSTS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:53:31.775236 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.074 seconds
+[0m17:53:31.780717 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:31.781197 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: create or replace temporary table "AIRBNB"."GOLD"."DIM_HOSTS__dbt_tmp"
+as (
+    
+    
+    with snapshot_query as (
+
+        with __dbt__cte__hosts as (
+
+
+WITH hosts AS
+(
+    SELECT 
+        HOST_ID,
+        HOST_NAME,
+        HOST_SINCE,
+        IS_SUPERHOST,
+        RESPONSE_RATE_QUALITY,
+        HOST_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM hosts
+) select * from __dbt__cte__hosts
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        HOST_ID as dbt_unique_key
+    
+
+        from "AIRBNB"."GOLD"."DIM_HOSTS"
+        where
+            
+		
+		
+
+		
+                ( (dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or dbt_valid_to is null )
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        HOST_ID as dbt_unique_key
+    
+,
+            HOST_CREATED_AT as dbt_updated_at,
+            HOST_CREATED_AT as dbt_valid_from,
+            
+  
+  coalesce(nullif(HOST_CREATED_AT, HOST_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+,
+            md5(coalesce(cast(HOST_ID as varchar ), '')
+         || '|' || coalesce(cast(HOST_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        HOST_ID as dbt_unique_key
+    
+,
+            HOST_CREATED_AT as dbt_updated_at,
+            HOST_CREATED_AT as dbt_valid_from,
+            HOST_CREATED_AT as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data.dbt_valid_from < source_data.HOST_CREATED_AT)
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data.dbt_valid_from < source_data.HOST_CREATED_AT)
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */;
+[0m17:53:32.226374 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.445 seconds
+[0m17:53:32.229164 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:32.229475 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: describe table "AIRBNB"."GOLD"."DIM_HOSTS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:53:32.310170 [debug] [Thread-2 (]: SQL status: SUCCESS 12 in 0.080 seconds
+[0m17:53:32.313419 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:32.313741 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: describe table "AIRBNB"."GOLD"."DIM_HOSTS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:53:32.414176 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.100 seconds
+[0m17:53:32.417649 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:32.417983 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: describe table "AIRBNB"."GOLD"."DIM_HOSTS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:53:32.495619 [debug] [Thread-2 (]: SQL status: SUCCESS 12 in 0.077 seconds
+[0m17:53:32.500493 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:32.500949 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: describe table "AIRBNB"."GOLD"."DIM_HOSTS"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:53:32.566180 [debug] [Thread-2 (]: SQL status: SUCCESS 10 in 0.064 seconds
+[0m17:53:32.581621 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:32.582268 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: describe table "AIRBNB"."GOLD"."DIM_HOSTS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:53:32.651301 [debug] [Thread-2 (]: SQL status: SUCCESS 12 in 0.069 seconds
+[0m17:53:32.655998 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:32.656447 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: select * from (
+        
+    
+    with snapshot_query as (
+
+        with __dbt__cte__hosts as (
+
+
+WITH hosts AS
+(
+    SELECT 
+        HOST_ID,
+        HOST_NAME,
+        HOST_SINCE,
+        IS_SUPERHOST,
+        RESPONSE_RATE_QUALITY,
+        HOST_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM hosts
+) select * from __dbt__cte__hosts
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        HOST_ID as dbt_unique_key
+    
+
+        from "AIRBNB"."GOLD"."DIM_HOSTS"
+        where
+            
+		
+		
+
+		
+                ( (dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or dbt_valid_to is null )
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        HOST_ID as dbt_unique_key
+    
+,
+            HOST_CREATED_AT as dbt_updated_at,
+            HOST_CREATED_AT as dbt_valid_from,
+            
+  
+  coalesce(nullif(HOST_CREATED_AT, HOST_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+,
+            md5(coalesce(cast(HOST_ID as varchar ), '')
+         || '|' || coalesce(cast(HOST_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        HOST_ID as dbt_unique_key
+    
+,
+            HOST_CREATED_AT as dbt_updated_at,
+            HOST_CREATED_AT as dbt_valid_from,
+            HOST_CREATED_AT as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data.dbt_valid_from < source_data.HOST_CREATED_AT)
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data.dbt_valid_from < source_data.HOST_CREATED_AT)
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:53:32.795430 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.138 seconds
+[0m17:53:32.797516 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:32.798165 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:53:32.868180 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.069 seconds
+[0m17:53:32.869601 [debug] [Thread-2 (]: Writing runtime sql for node "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:32.873275 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:32.874101 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: BEGIN
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:53:32.960695 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.085 seconds
+[0m17:53:32.962242 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:32.963145 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: merge into "AIRBNB"."GOLD"."DIM_HOSTS" as DBT_INTERNAL_DEST
+    using "AIRBNB"."GOLD"."DIM_HOSTS__dbt_tmp" as DBT_INTERNAL_SOURCE
+    on DBT_INTERNAL_SOURCE.dbt_scd_id = DBT_INTERNAL_DEST.dbt_scd_id
+
+    when matched
+     
+	
+	
+	and ((DBT_INTERNAL_DEST.dbt_valid_to = to_timestamp('9999-12-31 23:59:59'))
+ or DBT_INTERNAL_DEST.dbt_valid_to is null)
+
+     
+     and DBT_INTERNAL_SOURCE.dbt_change_type in ('update', 'delete')
+        then update
+        set dbt_valid_to = DBT_INTERNAL_SOURCE.dbt_valid_to
+
+    when not matched
+     and DBT_INTERNAL_SOURCE.dbt_change_type = 'insert'
+        then insert ("HOST_ID", "HOST_NAME", "HOST_SINCE", "IS_SUPERHOST", "RESPONSE_RATE_QUALITY", "HOST_CREATED_AT", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+        values ("HOST_ID", "HOST_NAME", "HOST_SINCE", "IS_SUPERHOST", "RESPONSE_RATE_QUALITY", "HOST_CREATED_AT", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */;
+[0m17:53:33.689788 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.726 seconds
+[0m17:53:33.691022 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_hosts"
+[0m17:53:33.691993 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_hosts: COMMIT
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_hosts"} */
+[0m17:53:33.870320 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.177 seconds
+[0m17:53:33.875227 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67b2ddba-cfa8-4267-a4af-78eb58637b42', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a45cd10>]}
+[0m17:53:33.877396 [info ] [Thread-2 (]: 2 of 3 OK snapshotted gold.dim_hosts ........................................... [[32mSUCCESS 0[0m in 2.19s]
+[0m17:53:33.878957 [debug] [Thread-2 (]: Finished running node snapshot.my_snowflake_project.dim_hosts
+[0m17:53:33.879800 [debug] [Thread-2 (]: Began running node snapshot.my_snowflake_project.dim_listings
+[0m17:53:33.881121 [info ] [Thread-2 (]: 3 of 3 START snapshot gold.dim_listings ........................................ [RUN]
+[0m17:53:33.882050 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly snapshot.my_snowflake_project.dim_hosts, now snapshot.my_snowflake_project.dim_listings)
+[0m17:53:33.882695 [debug] [Thread-2 (]: Began compiling node snapshot.my_snowflake_project.dim_listings
+[0m17:53:33.895774 [debug] [Thread-2 (]: Writing injected SQL for node "snapshot.my_snowflake_project.dim_listings"
+[0m17:53:33.897609 [debug] [Thread-2 (]: Began executing node snapshot.my_snowflake_project.dim_listings
+[0m17:53:33.925748 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_listings"
+[0m17:53:33.926256 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_listings: select * from (
+        
+    
+
+    select *,
+        md5(coalesce(cast(LISTING_ID as varchar ), '')
+         || '|' || coalesce(cast(LISTING_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id,
+        LISTING_CREATED_AT as dbt_updated_at,
+        LISTING_CREATED_AT as dbt_valid_from,
+        
+  
+  coalesce(nullif(LISTING_CREATED_AT, LISTING_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+from (
+        with __dbt__cte__listings as (
+
+
+WITH listings AS
+(
+    SELECT 
+        LISTING_ID,
+        PROPERTY_TYPE,
+        ROOM_TYPE,
+        CITY,
+        COUNTRY,
+        PRICE_PER_NIGHT_TAG,
+        LISTING_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM listings
+) select * from __dbt__cte__listings
+    ) sbq
+
+
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_listings"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_listings"} */
+[0m17:53:34.035468 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.109 seconds
+[0m17:53:34.038133 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_listings"
+[0m17:53:34.040148 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_listings: select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_listings"} */
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_listings"} */
+[0m17:53:34.169511 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.129 seconds
+[0m17:53:34.170537 [debug] [Thread-2 (]: Writing runtime sql for node "snapshot.my_snowflake_project.dim_listings"
+[0m17:53:34.173674 [debug] [Thread-2 (]: Using snowflake connection "snapshot.my_snowflake_project.dim_listings"
+[0m17:53:34.174415 [debug] [Thread-2 (]: On snapshot.my_snowflake_project.dim_listings: create or replace transient table AIRBNB.gold.dim_listings
+    
+    
+    
+    as (
+    
+
+    select *,
+        md5(coalesce(cast(LISTING_ID as varchar ), '')
+         || '|' || coalesce(cast(LISTING_CREATED_AT as varchar ), '')
+        ) as dbt_scd_id,
+        LISTING_CREATED_AT as dbt_updated_at,
+        LISTING_CREATED_AT as dbt_valid_from,
+        
+  
+  coalesce(nullif(LISTING_CREATED_AT, LISTING_CREATED_AT), to_timestamp('9999-12-31 23:59:59'))
+  as dbt_valid_to
+from (
+        with __dbt__cte__listings as (
+
+
+WITH listings AS
+(
+    SELECT 
+        LISTING_ID,
+        PROPERTY_TYPE,
+        ROOM_TYPE,
+        CITY,
+        COUNTRY,
+        PRICE_PER_NIGHT_TAG,
+        LISTING_CREATED_AT
+    FROM
+         AIRBNB.gold.obt
+)
+SELECT * FROM listings
+) select * from __dbt__cte__listings
+    ) sbq
+
+
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "snapshot.my_snowflake_project.dim_listings"} */;
+[0m17:53:34.640073 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.465 seconds
+[0m17:53:34.647751 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67b2ddba-cfa8-4267-a4af-78eb58637b42', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11194f680>]}
+[0m17:53:34.648703 [info ] [Thread-2 (]: 3 of 3 OK snapshotted gold.dim_listings ........................................ [[32mSUCCESS 1[0m in 0.77s]
+[0m17:53:34.649532 [debug] [Thread-2 (]: Finished running node snapshot.my_snowflake_project.dim_listings
+[0m17:53:34.652930 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:53:34.653529 [debug] [MainThread]: Connection 'snapshot.my_snowflake_project.dim_listings' was left open.
+[0m17:53:34.654058 [debug] [MainThread]: On snapshot.my_snowflake_project.dim_listings: Close
+[0m17:53:34.746270 [info ] [MainThread]: 
+[0m17:53:34.746684 [info ] [MainThread]: Finished running 3 snapshots in 0 hours 0 minutes and 6.57 seconds (6.57s).
+[0m17:53:34.747401 [debug] [MainThread]: Command end result
+[0m17:53:34.767180 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/manifest.json
+[0m17:53:34.771993 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/semantic_manifest.json
+[0m17:53:34.777891 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/run_results.json
+[0m17:53:34.778164 [info ] [MainThread]: 
+[0m17:53:34.778436 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:53:34.778619 [info ] [MainThread]: 
+[0m17:53:34.778842 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m17:53:34.781290 [debug] [MainThread]: Resource report: {"command_name": "snapshot", "command_success": true, "command_wall_clock_time": 7.5523896, "process_in_blocks": "0", "process_kernel_time": 0.389821, "process_mem_max_rss": "161251328", "process_out_blocks": "0", "process_user_time": 2.066591}
+[0m17:53:34.781750 [debug] [MainThread]: Command `dbt snapshot` succeeded at 17:53:34.781678 after 7.55 seconds
+[0m17:53:34.782083 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1021bac30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b1bbda0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a06f6e0>]}
+[0m17:53:34.782328 [debug] [MainThread]: Flushing usage events
+[0m17:53:35.774053 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:08:06.000427 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db65220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dd33ec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dd33c80>]}
+
+
+============================== 19:08:06.008396 | 6785ef07-1ac9-4aec-ba6e-04d5e11b3cb0 ==============================
+[0m19:08:06.008396 [info ] [MainThread]: Running with dbt=1.11.2
+[0m19:08:06.008783 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'profiles_dir': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project', 'static_parser': 'True', 'debug': 'False', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'quiet': 'False', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select gold', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'printer_width': '80', 'log_path': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/logs', 'no_print': 'None', 'use_experimental_parser': 'False', 'warn_error': 'None', 'log_format': 'default', 'empty': 'False', 'write_json': 'True', 'version_check': 'True', 'use_colors': 'True'}
+[0m19:08:06.288575 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:08:06.288991 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:08:06.289200 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:08:06.584393 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6785ef07-1ac9-4aec-ba6e-04d5e11b3cb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10eb5da90>]}
+[0m19:08:06.765677 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6785ef07-1ac9-4aec-ba6e-04d5e11b3cb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e329a60>]}
+[0m19:08:06.766672 [info ] [MainThread]: Registered adapter: snowflake=1.11.1
+[0m19:08:06.897770 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m19:08:07.011840 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:08:07.012124 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:08:07.012311 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:08:07.044479 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6785ef07-1ac9-4aec-ba6e-04d5e11b3cb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ebf5310>]}
+[0m19:08:07.102170 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/manifest.json
+[0m19:08:07.104296 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/semantic_manifest.json
+[0m19:08:07.119358 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6785ef07-1ac9-4aec-ba6e-04d5e11b3cb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10edf44a0>]}
+[0m19:08:07.119701 [info ] [MainThread]: Found 11 models, 3 analyses, 3 snapshots, 3 sources, 528 macros
+[0m19:08:07.119902 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6785ef07-1ac9-4aec-ba6e-04d5e11b3cb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dd77a10>]}
+[0m19:08:07.121037 [info ] [MainThread]: 
+[0m19:08:07.121256 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m19:08:07.121424 [info ] [MainThread]: 
+[0m19:08:07.121720 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m19:08:07.124223 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_AIRBNB'
+[0m19:08:07.176350 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB"
+[0m19:08:07.176624 [debug] [ThreadPool]: On list_AIRBNB: show terse schemas in database AIRBNB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB"} */
+[0m19:08:07.176804 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:08:08.270724 [debug] [ThreadPool]: SQL status: SUCCESS 8 in 1.094 seconds
+[0m19:08:08.275097 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB, now list_AIRBNB_gold)
+[0m19:08:08.285600 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_gold"
+[0m19:08:08.285902 [debug] [ThreadPool]: On list_AIRBNB_gold: show objects in AIRBNB.gold
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_gold"} */;
+[0m19:08:08.389379 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.103 seconds
+[0m19:08:08.391471 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB_gold, now list_AIRBNB_bronze)
+[0m19:08:08.394454 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_bronze"
+[0m19:08:08.394800 [debug] [ThreadPool]: On list_AIRBNB_bronze: show objects in AIRBNB.bronze
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_bronze"} */;
+[0m19:08:08.509329 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.114 seconds
+[0m19:08:08.512530 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_AIRBNB_bronze, now list_AIRBNB_silver)
+[0m19:08:08.517515 [debug] [ThreadPool]: Using snowflake connection "list_AIRBNB_silver"
+[0m19:08:08.518228 [debug] [ThreadPool]: On list_AIRBNB_silver: show objects in AIRBNB.silver
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "connection_name": "list_AIRBNB_silver"} */;
+[0m19:08:08.601943 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.083 seconds
+[0m19:08:08.605545 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6785ef07-1ac9-4aec-ba6e-04d5e11b3cb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10edf52e0>]}
+[0m19:08:08.610891 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.fact
+[0m19:08:08.611866 [info ] [Thread-2 (]: 1 of 2 START sql table model gold.fact ......................................... [RUN]
+[0m19:08:08.612873 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_AIRBNB_silver, now model.my_snowflake_project.fact)
+[0m19:08:08.613418 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.fact
+[0m19:08:08.621931 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.fact"
+[0m19:08:08.622819 [debug] [Thread-2 (]: Began executing node model.my_snowflake_project.fact
+[0m19:08:08.657648 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_snowflake_project.fact"
+[0m19:08:08.659070 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.fact"
+[0m19:08:08.659353 [debug] [Thread-2 (]: On model.my_snowflake_project.fact: create or replace transient table AIRBNB.gold.fact
+    
+    
+    
+    as (
+
+    SELECT
+    
+            GOLD_obt.BOOKING_ID,GOLD_obt.LISTING_ID,GOLD_obt.HOST_ID,GOLD_obt.TOTAL_AMOUNT, GOLD_obt.SERVICE_FEE, GOLD_obt.CLEANING_FEE, GOLD_obt.ACCOMMODATES, GOLD_obt.BEDROOMS, GOLD_obt.BATHROOMS, GOLD_obt.PRICE_PER_NIGHT,GOLD_obt.PRICE_PER_PERSON,  GOLD_obt.RESPONSE_RATE
+
+    FROM 
+        
+        
+            AIRBNB.GOLD.obt AS GOLD_obt
+        
+            
+              
+            LEFT JOIN AIRBNB.GOLD.DIM_LISTINGS AS DIM_listings
+            ON GOLD_obt.LISTING_ID = DIM_listings.LISTING_ID
+            
+            
+              
+            LEFT JOIN AIRBNB.GOLD.DIM_HOSTS AS DIM_hosts
+            ON GOLD_obt.HOST_ID = DIM_hosts.HOST_ID
+            
+            
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.fact"} */;
+[0m19:08:11.790669 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 3.130 seconds
+[0m19:08:11.831189 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6785ef07-1ac9-4aec-ba6e-04d5e11b3cb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11400bb30>]}
+[0m19:08:11.832223 [info ] [Thread-2 (]: 1 of 2 OK created sql table model gold.fact .................................... [[32mSUCCESS 1[0m in 3.22s]
+[0m19:08:11.832856 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.fact
+[0m19:08:11.833354 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.obt
+[0m19:08:11.834066 [info ] [Thread-2 (]: 2 of 2 START sql table model gold.obt .......................................... [RUN]
+[0m19:08:11.834547 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.fact, now model.my_snowflake_project.obt)
+[0m19:08:11.834860 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.obt
+[0m19:08:11.846136 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.obt"
+[0m19:08:11.847279 [debug] [Thread-2 (]: Began executing node model.my_snowflake_project.obt
+[0m19:08:11.849602 [debug] [Thread-2 (]: Writing runtime sql for node "model.my_snowflake_project.obt"
+[0m19:08:11.851798 [debug] [Thread-2 (]: Using snowflake connection "model.my_snowflake_project.obt"
+[0m19:08:11.852331 [debug] [Thread-2 (]: On model.my_snowflake_project.obt: create or replace transient table AIRBNB.gold.obt
+    
+    
+    
+    as (
+
+SELECT
+    
+        silver_bookings.BOOKING_ID, silver_bookings.BOOKING_DATE, silver_bookings.TOTAL_AMOUNT, silver_bookings.SERVICE_FEE, silver_bookings.CLEANING_FEE, silver_bookings.BOOKING_STATUS, silver_bookings.CREATED_AT AS BOOKING_CREATED_AT, silver_bookings.LISTING_ID AS BOOKING_LISTING_ID,
+    
+        silver_listings.LISTING_ID, silver_listings.HOST_ID, silver_listings.PROPERTY_TYPE, silver_listings.ROOM_TYPE, silver_listings.CITY, silver_listings.COUNTRY, silver_listings.ACCOMMODATES, silver_listings.BEDROOMS, silver_listings.BATHROOMS, silver_listings.PRICE_PER_NIGHT, silver_listings.PRICE_PER_NIGHT_TAG,silver_listings.PRICE_PER_PERSON,silver_listings.CREATED_AT AS LISTING_CREATED_AT,
+    
+        silver_hosts.HOST_NAME, silver_hosts.IS_SUPERHOST, silver_hosts.HOST_SINCE, silver_hosts.RESPONSE_RATE, silver_hosts.RESPONSE_RATE_QUALITY, silver_hosts.CREATED_AT AS HOST_CREATED_AT
+    
+FROM AIRBNB.silver.silver_BOOKINGS AS silver_bookings
+
+
+LEFT JOIN AIRBNB.silver.silver_LISTINGS AS silver_listings
+    ON silver_bookings.LISTING_ID = silver_listings.LISTING_ID
+
+LEFT JOIN AIRBNB.silver.silver_HOSTS AS silver_hosts
+    ON silver_listings.HOST_ID = silver_hosts.HOST_ID
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "my_snowflake_project", "target_name": "dev", "node_id": "model.my_snowflake_project.obt"} */;
+[0m19:08:12.555282 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.702 seconds
+[0m19:08:12.566409 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6785ef07-1ac9-4aec-ba6e-04d5e11b3cb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1140b9490>]}
+[0m19:08:12.567580 [info ] [Thread-2 (]: 2 of 2 OK created sql table model gold.obt ..................................... [[32mSUCCESS 1[0m in 0.73s]
+[0m19:08:12.568540 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.obt
+[0m19:08:12.570281 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.bookings
+[0m19:08:12.571069 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.obt, now model.my_snowflake_project.bookings)
+[0m19:08:12.571703 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.bookings
+[0m19:08:12.576954 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.bookings"
+[0m19:08:12.579282 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.bookings
+[0m19:08:12.579831 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.hosts
+[0m19:08:12.580384 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.bookings, now model.my_snowflake_project.hosts)
+[0m19:08:12.580843 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.hosts
+[0m19:08:12.586262 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.hosts"
+[0m19:08:12.588322 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.hosts
+[0m19:08:12.588811 [debug] [Thread-2 (]: Began running node model.my_snowflake_project.listings
+[0m19:08:12.589312 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.my_snowflake_project.hosts, now model.my_snowflake_project.listings)
+[0m19:08:12.589806 [debug] [Thread-2 (]: Began compiling node model.my_snowflake_project.listings
+[0m19:08:12.593758 [debug] [Thread-2 (]: Writing injected SQL for node "model.my_snowflake_project.listings"
+[0m19:08:12.595055 [debug] [Thread-2 (]: Finished running node model.my_snowflake_project.listings
+[0m19:08:12.596297 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:08:12.596599 [debug] [MainThread]: Connection 'model.my_snowflake_project.listings' was left open.
+[0m19:08:12.596899 [debug] [MainThread]: On model.my_snowflake_project.listings: Close
+[0m19:08:12.686711 [info ] [MainThread]: 
+[0m19:08:12.687415 [info ] [MainThread]: Finished running 2 table models in 0 hours 0 minutes and 5.56 seconds (5.56s).
+[0m19:08:12.688475 [debug] [MainThread]: Command end result
+[0m19:08:12.730164 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/manifest.json
+[0m19:08:12.738279 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/semantic_manifest.json
+[0m19:08:12.745060 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/target/run_results.json
+[0m19:08:12.745493 [info ] [MainThread]: 
+[0m19:08:12.745845 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m19:08:12.746101 [info ] [MainThread]: 
+[0m19:08:12.746405 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m19:08:12.749494 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 6.8063407, "process_in_blocks": "0", "process_kernel_time": 0.442508, "process_mem_max_rss": "142622720", "process_out_blocks": "0", "process_user_time": 1.733817}
+[0m19:08:12.750241 [debug] [MainThread]: Command `dbt run` succeeded at 19:08:12.750149 after 6.81 seconds
+[0m19:08:12.751098 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dd33f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10539b200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10da3aa80>]}
+[0m19:08:12.751735 [debug] [MainThread]: Flushing usage events
+[0m19:08:13.834801 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:33:27.165636 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c63bf20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d353fb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d353bc0>]}
+
+
+============================== 19:33:27.171787 | fc0056ec-a8ad-456b-b4c4-02fb952eb892 ==============================
+[0m19:33:27.171787 [info ] [MainThread]: Running with dbt=1.11.2
+[0m19:33:27.172143 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'invocation_command': 'dbt ', 'log_path': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/logs', 'debug': 'False', 'log_cache_events': 'False', 'version_check': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'empty': 'None', 'use_colors': 'True', 'static_parser': 'True', 'write_json': 'True', 'indirect_selection': 'eager', 'no_print': 'None', 'printer_width': '80', 'profiles_dir': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project', 'target_path': 'None', 'introspect': 'True', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m19:33:27.380830 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'fc0056ec-a8ad-456b-b4c4-02fb952eb892', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d38da90>]}
+[0m19:33:27.395528 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m19:33:27.396047 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m19:33:27.398116 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 0.2741872, "process_in_blocks": "0", "process_kernel_time": 0.139572, "process_mem_max_rss": "110166016", "process_out_blocks": "0", "process_user_time": 0.898383}
+[0m19:33:27.398459 [debug] [MainThread]: Command `cli deps` succeeded at 19:33:27.398392 after 0.27 seconds
+[0m19:33:27.398686 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d3085f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d308320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d38da90>]}
+[0m19:33:27.398902 [debug] [MainThread]: Flushing usage events
+[0m19:33:28.396795 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:35:24.723236 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba8bb60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b3f9400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b3f9370>]}
+
+
+============================== 19:35:24.730035 | 321c4511-b7d1-4acc-9c37-3d93df4c1256 ==============================
+[0m19:35:24.730035 [info ] [MainThread]: Running with dbt=1.11.2
+[0m19:35:24.730414 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'no_print': 'None', 'use_colors': 'True', 'profiles_dir': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project', 'use_experimental_parser': 'False', 'invocation_command': 'dbt ', 'introspect': 'True', 'printer_width': '80', 'cache_selected_only': 'False', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'target_path': 'None', 'version_check': 'True', 'empty': 'None', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'partial_parse': 'True', 'warn_error': 'None', 'quiet': 'False', 'static_parser': 'True', 'indirect_selection': 'eager', 'log_path': '/Users/pushpakmahajan/Desktop/AWS_DBT_Snowflake/my_snowflake_project/logs'}
+[0m19:35:24.809753 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '321c4511-b7d1-4acc-9c37-3d93df4c1256', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1097026c0>]}
+[0m19:35:24.828410 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m19:35:24.840615 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m19:35:24.896348 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 0.22221966, "process_in_blocks": "0", "process_kernel_time": 0.206263, "process_mem_max_rss": "99549184", "process_out_blocks": "0", "process_user_time": 1.034269}
+[0m19:35:24.896826 [debug] [MainThread]: Command `cli deps` succeeded at 19:35:24.896734 after 0.22 seconds
+[0m19:35:24.897080 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10300aae0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c1c4e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c23b320>]}
+[0m19:35:24.897934 [debug] [MainThread]: Flushing usage events
+[0m19:35:25.912884 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,1 @@
+SELECT * FROM {{ref('silver_listings')}} LIMIT 100
